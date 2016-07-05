@@ -9,5 +9,5 @@ Documentation
 
 Development
 
-* [Structure of the project](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Structure-of-the-software)
+* [Structure of the software](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Structure-of-the-software)
 * [Creating starters to specific JSF component library](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Creating-starters-to-specific-JSF-component-library)
