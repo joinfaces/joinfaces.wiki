@@ -1,0 +1,1 @@
+The JSF Spring Boot Starter roadmap is community driven and the issues and goals for future releases are best reflected in the [Milestones section](https://github.com/persapiens/jsf-spring-boot-starter/milestones).
