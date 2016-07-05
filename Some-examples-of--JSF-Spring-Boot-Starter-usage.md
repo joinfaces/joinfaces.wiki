@@ -1,4 +1,3 @@
-### Some examples of JSF Spring Boot Starter usage
 
 Application | Description
 ------------ | -------------
