@@ -4,6 +4,7 @@ General
 
 Documentation
 
+* [Readme](https://github.com/persapiens/jsf-spring-boot-starter/blob/master/README.md)
 * [Some examples of JSF Spring Boot Starter usage](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Some-examples-of--JSF-Spring-Boot-Starter-usage)
 
 Development
