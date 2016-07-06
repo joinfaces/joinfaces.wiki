@@ -26,6 +26,4 @@
 - See [BootsFaces Starter](https://github.com/persapiens/jsf-spring-boot-starter/tree/master/jsf-bootsfaces-spring-boot-starter) as good library example.
 
 ## 4. Create example using the new starter and library components
-- Fork [jsf-spring-boot-starter-example](https://github.com/persapiens/jsf-spring-boot-starter-example) if you prefer
-
-
+- Fork [jsf-spring-boot-starter-example](https://github.com/persapiens/jsf-spring-boot-starter-example) if you prefer.
