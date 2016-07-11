@@ -14,7 +14,7 @@ Application | Starter | Description
 [PrimeFacesLayout](https://github.com/persapiens/BootsFaces-Examples/tree/master/PrimeFacesLayoutJSBS) | jsf-jetty-bootsfaces-spring-boot-starter | Fork of PrimeFacesLayout BootsFaces Examples.
 [ResponsiveDesign](https://github.com/persapiens/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of ResponsiveDesign BootsFaces Examples.
 [ModalDialogs](https://github.com/persapiens/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
-[BootsFacesPanelGrid](https://github.com/persapiens/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of BootsFacesPanelGrid BootsFaces Examples.
+[PanelGrid](https://github.com/persapiens/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
 
 ## Examples of using ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
 
