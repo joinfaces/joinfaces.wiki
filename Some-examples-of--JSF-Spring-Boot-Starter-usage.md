@@ -11,8 +11,8 @@ Application | Starter | Description
 ------------ | ------------- | -------------
 [Adding PrimeFaces to BootsFaces](https://github.com/persapiens/BootsFaces-Examples/tree/master/AddingPrimeFaces5.3JSBS) | jsf-bootsfaces-spring-boot-starter | Fork of Adding PrimeFaces BootsFaces Examples.
 [BootsFacesAJAX](https://github.com/persapiens/BootsFaces-Examples/tree/master/AJAXJSBS) | jsf-myfaces-bootsfaces-spring-boot-starter | Fork of AJAX BootsFaces Examples.
-[Layout](https://github.com/persapiens/BootsFaces-Examples/tree/master/PrimeFacesLayoutJSBS) | jsf-jetty-bootsfaces-spring-boot-starter | Fork of PrimeFacesLayout BootsFaces Examples.
-[Responsive](https://github.com/persapiens/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of ResponsiveDesign BootsFaces Examples.
+[Layout](https://github.com/persapiens/BootsFaces-Examples/tree/master/PrimeFacesLayoutJSBS) | jsf-jetty-bootsfaces-spring-boot-starter | Fork of PrimeFaces Layout BootsFaces Examples.
+[Responsive](https://github.com/persapiens/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of Responsive Design BootsFaces Examples.
 [ModalDialogs](https://github.com/persapiens/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
 [PanelGrid](https://github.com/persapiens/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
 
