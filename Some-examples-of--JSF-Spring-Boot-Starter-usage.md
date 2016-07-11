@@ -9,5 +9,6 @@ Application | Starter | Description
 [ModalDialogs](https://github.com/persapiens/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
 [BootsFacesPanelGrid](https://github.com/persapiens/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of BootsFacesPanelGrid BootsFaces Examples.
 [ButterFaces with BootsFaces Integration](https://github.com/persapiens/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
+[ButterFaces with PrimeFaces Integration](https://github.com/persapiens/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
 [Jsf Spring Boot Starter Example War](https://github.com/persapiens/jsf-spring-boot-starter-example-war) | jsf-myfaces-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with WAR packaging.
 
