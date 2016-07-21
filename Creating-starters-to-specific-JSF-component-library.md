@@ -16,14 +16,14 @@
 - Create META-INF/spring.factories to spring boot initialize **Library**SpringBootAutoconfiguration
 - If necessary, create faces-config.xml to add some jsf configuration.
 - Tests should be included.
-- See [BootsFaces Autoconfigure](https://github.com/persapiens/jsf-spring-boot-starter/tree/master/jsf-spring-boot-autoconfigures/jsf-bootsfaces-spring-boot-autoconfigure) as good library example.
+- See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/jsf-spring-boot-autoconfigures/jsf-bootsfaces-spring-boot-autoconfigure) as good library example.
 
 ## 3. Create six jsf library spring boot starters
 
 - Create pom.xml adding all of requeried dependencies to use the library, including servlet container (tomcat jetty or undertow), jsf implementation (mojarra or myfaces) and other libraries.
 - Include empty class to force javadoc generation.
 - Test compatibility with default libraries [OmniFaces](http://omnifaces.org) and [PrimeFaces](http://primefaces.org).
-- See [BootsFaces Starter](https://github.com/persapiens/jsf-spring-boot-starter/tree/master/jsf-spring-boot-starters/jsf-bootsfaces-spring-boot-starter) as good library example.
+- See [BootsFaces Starter](https://github.com/joinfaces/joinfaces/tree/master/jsf-spring-boot-starters/jsf-bootsfaces-spring-boot-starter) as good library example.
 
 ## 4. Create example using the new starter and library components
-- Fork [jsf-spring-boot-starter-example](https://github.com/persapiens/jsf-spring-boot-starter-example) if you prefer.
+- Fork [joinfaces-example](https://github.com/joinfaces/joinfaces-example) if you prefer.
