@@ -1,4 +1,4 @@
-## Examples of using PrimeFaces + PrimeFaces Examples
+## Examples of using PrimeFaces + PrimeFacesExtensions
 
 Application | Starter | Description
 ------------ | ------------- | -------------
