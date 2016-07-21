@@ -1,13 +1,13 @@
 General
 
-* [Roadmap](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Roadmap)
+* [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
 
 Documentation
 
-* [Readme](https://github.com/persapiens/jsf-spring-boot-starter/blob/master/README.md)
-* [Some examples of JSF Spring Boot Starter usage](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Some-examples-of--JSF-Spring-Boot-Starter-usage)
+* [Readme](https://github.com/joinfaces/joinfaces/blob/master/README.md)
+* [Some examples of JSF Spring Boot Starter usage](https://github.com/joinfaces/joinfaces/wiki/Some-examples-of--JSF-Spring-Boot-Starter-usage)
 
 Development
 
-* [Structure of the software](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Structure-of-the-software)
-* [Creating starters to specific JSF component library](https://github.com/persapiens/jsf-spring-boot-starter/wiki/Creating-starters-to-specific-JSF-component-library)
+* [Structure of the software](https://github.com/joinfaces/joinfaces/wiki/Structure-of-the-software)
+* [Creating starters to specific JSF component library](https://github.com/joinfaces/joinfaces/wiki/Creating-starters-to-specific-JSF-component-library)
