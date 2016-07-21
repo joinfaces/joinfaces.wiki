@@ -1,0 +1,24 @@
+## Examples of using PrimeFaces + PrimeFaces Examples
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[JoinFaces Example](https://github.com/joinfaces/joinfaces-example) | jsf-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with JAR packaging. It may help you to choose the JSF Spring Boot Starter that fits your needs.
+[JoinFaces Example War](https://github.com/joinfaces/joinfaces-example-war) | jsf-myfaces-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with WAR packaging.
+
+## Examples of using BootsFaces + AngularFaces + PrimeFaces + PrimeFacesExtensions
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[Adding PrimeFaces to BootsFaces](https://github.com/joinfaces/BootsFaces-Examples/tree/master/AddingPrimeFaces5.3JSBS) | jsf-bootsfaces-spring-boot-starter | Fork of Adding PrimeFaces BootsFaces Examples.
+[AJAX](https://github.com/joinfaces/BootsFaces-Examples/tree/master/AJAXJSBS) | jsf-myfaces-bootsfaces-spring-boot-starter | Fork of AJAX BootsFaces Examples.
+[Layout](https://github.com/joinfaces/BootsFaces-Examples/tree/master/PrimeFacesLayoutJSBS) | jsf-jetty-bootsfaces-spring-boot-starter | Fork of PrimeFaces Layout BootsFaces Examples.
+[Responsive](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of Responsive Design BootsFaces Examples.
+[ModalDialogs](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
+[PanelGrid](https://github.com/joinfaces/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
+
+## Examples of using ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
+[ButterFaces with PrimeFaces Integration](https://github.com/joinfaces/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
