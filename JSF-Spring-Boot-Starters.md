@@ -1,5 +1,3 @@
-### JSF Spring Boot Starters
-
 There are eighteen JSF Spring Boot Starters available. Each starter autoconfigures one Servlet Container, one JSF Implementation and compatible JSF Libraries. 
 
 You can use the table below to discover the starter that fits your needs. Running [JoinFaces Example](https://joinfaces-example.herokuapp.com/starter.jsf) may help you choose the starter too.
