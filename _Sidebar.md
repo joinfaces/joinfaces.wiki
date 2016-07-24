@@ -15,5 +15,5 @@ Development
 
 * [Getting Help](https://github.com/joinfaces/joinfaces/wiki/Getting-Help)
 * [Contributing](https://github.com/joinfaces/joinfaces/wiki/Contributing)
-* [Structure of the software](https://github.com/joinfaces/joinfaces/wiki/Structure-of-the-software)
-* [Creating JSF Starters to some library](https://github.com/joinfaces/joinfaces/wiki/Creating-starters-to-specific-JSF-component-library)
+* [Structure of JoinFaces](https://github.com/joinfaces/joinfaces/wiki/Structure-of-the-software)
+* [Creating JSF Starters](https://github.com/joinfaces/joinfaces/wiki/Creating-starters-to-specific-JSF-component-library)
