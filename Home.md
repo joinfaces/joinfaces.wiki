@@ -5,6 +5,7 @@ General
 Documentation
 
 * [Readme](https://github.com/joinfaces/joinfaces/blob/master/README.md)
+* [JSF Spring Boot Starters](https://github.com/joinfaces/joinfaces/wiki/JSF-Spring-Boot-Starters)
 * [Some examples of JSF Spring Boot Starter usage](https://github.com/joinfaces/joinfaces/wiki/Some-examples-of-JSF-Spring-Boot-Starter-usage)
 
 Development
