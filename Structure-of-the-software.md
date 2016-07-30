@@ -19,7 +19,6 @@ module | Description
 [jsf-myfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-myfaces-spring-boot-autoconfigure)	| Jsf Spring Boot AutoConfiguration for [MyFaces](http://myfaces.apache.org/).
 [jsf-omnifaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-omnifaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for [OmniFaces](http://omnifaces.org/).
 [jsf-primefaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-primefaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [PrimeFaces](http://primefaces.org/).
-[jsf-primefaces53-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-primefaces53-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [PrimeFaces 5.3](http://primefaces.org/).
 [jsf-bootsfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-bootsfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [BootsFaces](http://bootsfaces.net/).
 [jsf-butterfaces-spring-boot-autoconfigure](../tree/master//jsf-spring-boot-autoconfiguresjsf-butterfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [ButterFaces](http://butterfaces.net/).
 [jsf-angularfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-angularfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [AngularFaces](http://angularfaces.net/).
