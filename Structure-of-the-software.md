@@ -5,7 +5,7 @@ See what's inside root module:
 
 module | Description
 ------------ | -------------
-[jsf-spring-boot-parent](../tree/master/jsf-spring-boot-parent)	| Parent Project of all modules. Defines properties, dependencyManagement, dependencies and pluginManagement. Defines also quality checks with [Checkstyle](http://checkstyle.sourceforge.net/), [PMD](https://pmd.github.io/), [CPD](https://pmd.github.io/), [Cycles](https://github.com/andrena/no-package-cycles-enforcer-rule), [FindBugs](http://findbugs.sourceforge.net/).
+[jsf-spring-boot-parent](../tree/master/jsf-spring-boot-parent)	| Parent Project of all modules. Defines properties, dependencyManagement and pluginManagement. Defines cobertura, enforce and release plugins. Defines also  profiles to quality checks with [Checkstyle](http://checkstyle.sourceforge.net/), [PMD](https://pmd.github.io/), [CPD](https://pmd.github.io/), [Cycles](https://github.com/andrena/no-package-cycles-enforcer-rule), [FindBugs](http://findbugs.sourceforge.net/) and [Cobertura](http://www.mojohaus.org/cobertura-maven-plugin/).
 [jsf-spring-boot-integration](../tree/master/jsf-spring-boot-integration)	| Integration solutions for [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [Spring Boot](http://projects.spring.io/spring-boot/) like [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [CDI](http://www.cdi-spec.org/) annotations support and [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
 [jsf-spring-boot-autoconfigures](../tree/master/jsf-spring-boot-autoconfigures)	| Group of all Auto Configure modules.
 [jsf-spring-boot-starters](../tree/master/jsf-spring-boot-starters)	| Group of all Starter modules.
