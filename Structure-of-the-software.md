@@ -7,25 +7,8 @@ module | Description
 ------------ | -------------
 [jsf-spring-boot-parent](../tree/master/jsf-spring-boot-parent)	| Parent Project of all modules. Defines properties, dependencyManagement and pluginManagement. Defines cobertura, enforce and release plugins. Defines also  profiles to quality checks with [Checkstyle](http://checkstyle.sourceforge.net/), [PMD](https://pmd.github.io/), [CPD](https://pmd.github.io/), [Cycles](https://github.com/andrena/no-package-cycles-enforcer-rule), [FindBugs](http://findbugs.sourceforge.net/), [Failsafe](http://maven.apache.org/surefire/maven-failsafe-plugin/) and [Cobertura](http://www.mojohaus.org/cobertura-maven-plugin/).
 [jsf-spring-boot-integration](../tree/master/jsf-spring-boot-integration)	| Integration solutions for [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [Spring Boot](http://projects.spring.io/spring-boot/) like [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [CDI](http://www.cdi-spec.org/) annotations support and [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
-[jsf-spring-boot-autoconfigures](../tree/master/jsf-spring-boot-autoconfigures)	| Group of all Auto Configure modules.
+[jsf-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for JavaxFaces, [Mojarra](https://javaserverfaces.java.net/), [MyFaces](http://myfaces.apache.org/), [OmniFaces](http://omnifaces.org/), [PrimeFaces](http://primefaces.org/), [BootsFaces](http://bootsfaces.net/), [ButterFaces](http://butterfaces.net/), [AngularFaces](http://angularfaces.net/), [Jetty](http://www.eclipse.org/jetty) and [Undertow](http://undertow.io).
 [jsf-spring-boot-starters](../tree/master/jsf-spring-boot-starters)	| Group of all Starter modules.
-
-See what's inside jsf-spring-boot-autoconfigures module:
-
-module | Description
------------- | -------------
-[jsf-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for JavaxFaces.
-[jsf-mojarra-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-mojarra-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for [Mojarra](https://javaserverfaces.java.net/).
-[jsf-myfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-myfaces-spring-boot-autoconfigure)	| Jsf Spring Boot AutoConfiguration for [MyFaces](http://myfaces.apache.org/).
-[jsf-omnifaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-omnifaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for [OmniFaces](http://omnifaces.org/).
-[jsf-primefaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-primefaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [PrimeFaces](http://primefaces.org/).
-[jsf-bootsfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-bootsfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [BootsFaces](http://bootsfaces.net/).
-[jsf-butterfaces-spring-boot-autoconfigure](../tree/master//jsf-spring-boot-autoconfiguresjsf-butterfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [ButterFaces](http://butterfaces.net/).
-[jsf-angularfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-angularfaces-spring-boot-autoconfigure)	| Jsf Spring Boot Autoconfiguration for  [AngularFaces](http://angularfaces.net/).
-[jsf-jetty-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-jetty-spring-boot-autoconfigure)	| Jsf Spring Boot AutoConfiguration for [Jetty](http://www.eclipse.org/jetty).
-[jsf-jetty-myfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-jetty-myfaces-spring-boot-autoconfigure)	| Jsf Spring Boot AutoConfiguration for [Jetty](http://www.eclipse.org/jetty) and [MyFaces](http://myfaces.apache.org/).
-[jsf-undertow-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-undertow-spring-boot-autoconfigure) | Jsf Spring Boot AutoConfiguration for [Undertow](http://undertow.io).
-[jsf-undertow-myfaces-spring-boot-autoconfigure](../tree/master/jsf-spring-boot-autoconfigures/jsf-undertow-myfaces-spring-boot-autoconfigure) | Jsf Spring Boot AutoConfiguration for [Undertow](http://undertow.io) and [MyFaces](http://myfaces.apache.org/).
 
 See what's inside jsf-spring-boot-starters module:
 
