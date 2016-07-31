@@ -8,7 +8,7 @@
 - Use the **lastest stable** version of the library.
 - It should ideally be deployed at maven central.
 
-## 2. Add org.joinfaces.**library** package at jsf-spring-boot-autoconfigure module
+## 2. Add library package at jsf-spring-boot-autoconfigure module
 - Mark all of dependencies as **provided** at pom.xml.
 - Create **Library**Properties and **Library**ServletContextConfigurer classes. Create library namespace from context-param of the library.
 - Create **Library**ServletContextInitializer class. Verify if there is faces-context.xml with another name inside the library. Check META-INF/services/ServletContainerInitializer inside library.jar to see if any ServletContainerInitializer should be initialized.
