@@ -16,7 +16,7 @@
 - Create META-INF/spring.factories to spring boot initialize **Library**SpringBootAutoconfiguration
 - If necessary, create faces-config.xml to add some jsf configuration.
 - Tests should be included.
-- See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/jsf-spring-boot-autoconfigure/src/main/java/org/joinfaces/bootsfaces) as good library example.
+- See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/jsf-spring-boot-autoconfigure/src/main/java/org/joinfaces/bootsfaces) as good library example. Of course, don't forget [test](https://github.com/joinfaces/joinfaces/tree/master/jsf-spring-boot-autoconfigure/src/test/java/org/joinfaces/bootsfaces).
 
 ## 3. Create six jsf library spring boot starters
 
