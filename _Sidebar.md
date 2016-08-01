@@ -10,6 +10,8 @@ Documentation
 * [JSF and CDI annotations](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
 * [Spring Security JSF Facelet Tag](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
 * [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
+* [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
+* [Using WAR packaging](https://github.com/joinfaces/joinfaces/issues/77)
 
 Development
 
