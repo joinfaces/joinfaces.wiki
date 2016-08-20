@@ -20,6 +20,7 @@
 
 ## 3. Create six jsf library spring boot starters
 
+- Add all of six jsf library spring boot starters to *modules* section of jsf-spring-boot-starters/pom.xml
 - Create pom.xml adding all of requeried dependencies to use the library, including servlet container (tomcat jetty or undertow), jsf implementation (mojarra or myfaces) and other libraries.
 - Include empty class to force javadoc generation.
 - Test compatibility with default libraries [OmniFaces](http://omnifaces.org) and [PrimeFaces](http://primefaces.org).
