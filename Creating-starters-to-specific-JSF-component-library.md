@@ -9,7 +9,7 @@
 - It should ideally be deployed at maven central.
 
 ## 2. Add library package at jsf-spring-boot-autoconfigure module
-- Mark all of dependencies as **provided** at pom.xml.
+- Mark all of dependencies of the library as **provided** at pom.xml.
 - Create **Library**Properties and **Library**ServletContextConfigurer classes. Create library namespace from context-param of the library.
 - Create **Library**ServletContextInitializer class. Verify if there is faces-context.xml with another name inside the library. Check META-INF/services/ServletContainerInitializer inside library.jar to see if any ServletContainerInitializer should be initialized.
 - Create **Library**SpringBootAutoconfiguration. It should instantiate **Library**ServletContextInitializer and activate **Library**Properties.
