@@ -22,3 +22,9 @@ Application | Starter | Description
 ------------ | ------------- | -------------
 [ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
 [ButterFaces with PrimeFaces Integration](https://github.com/joinfaces/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
+
+## Examples of using RichFaces
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[JoinFaces with RichFaces](https://github.com/jamillosantos/joinfaces-richfaces-example) | jsf-richfaces-spring-boot-starter | JoinFaces with RichFaces.
