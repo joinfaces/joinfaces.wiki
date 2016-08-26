@@ -27,4 +27,4 @@ Application | Starter | Description
 
 Application | Starter | Description
 ------------ | ------------- | -------------
-[JoinFaces with RichFaces](https://github.com/jamillosantos/joinfaces-richfaces-example) | jsf-richfaces-spring-boot-starter | JoinFaces with RichFaces.
+[JoinFaces with RichFaces](https://github.com/joinfaces/joinfaces-richfaces-example) | jsf-richfaces-spring-boot-starter | JoinFaces with RichFaces.
