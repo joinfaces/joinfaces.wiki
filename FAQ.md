@@ -6,7 +6,7 @@
 
 [Answer here.](https://github.com/joinfaces/joinfaces/issues/174)
 
-### 3. Is it possible to configure more than one joinfaces starters?
+### 3. Is it possible to use more than one joinfaces starters per application?
 
 Yes, but you **must** use **only one** servlet container and **one** jsf implementation per application. For example, you can't mix [Tomcat](http://tomcat.apache.org) and [Jetty](http://www.eclipse.org/jetty) in the same application. You can't mix [Mojarra](https://javaserverfaces.java.net/) and [MyFaces](http://myfaces.apache.org/) too.
 
