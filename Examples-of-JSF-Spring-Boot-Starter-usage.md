@@ -20,7 +20,7 @@ Application | Starter | Description
 
 Application | Starter | Description
 ------------ | ------------- | -------------
-[ButterFaces on Spring Boot using JoinFaces](https://github.com/ButterFaces/spring-boot-joinfaces) | jsf-butterfaces-spring-boot-starter | https://github.com/ButterFaces/spring-boot-joinfaces.
+[ButterFaces on Spring Boot using JoinFaces](https://github.com/ButterFaces/spring-boot-joinfaces) | jsf-butterfaces-spring-boot-starter | ButterFaces on Spring Boot using JoinFaces.
 [ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
 [ButterFaces with PrimeFaces Integration](https://github.com/joinfaces/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
 
