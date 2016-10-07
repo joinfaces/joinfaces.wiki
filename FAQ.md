@@ -12,13 +12,10 @@ Yes, but you **must** use **only one** servlet container and **one** jsf impleme
 
 Unfortynately, jsf component libraries are not fully compatible. That's why JoinFaces has so many [starters.](https://github.com/joinfaces/joinfaces/wiki/JSF-Spring-Boot-Starters)
 
-### 4. Why custom components are not rendered?
-
-[Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
-
-### 5. How to add custom login screen?
+### 4. How to add custom login screen?
 
 [Answer here.](https://github.com/joinfaces/joinfaces-example/issues/58)
 
+### 5. Why custom components are not rendered?
 
-
+[Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
