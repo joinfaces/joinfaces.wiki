@@ -11,3 +11,9 @@
 Yes, but you **must** use **only one** servlet container and **one** jsf implementation per application. For example, you can't mix [Tomcat](http://tomcat.apache.org) and [Jetty](http://www.eclipse.org/jetty) in the same application. You can't mix [Mojarra](https://javaserverfaces.java.net/) and [MyFaces](http://myfaces.apache.org/) too.
 
 Unfortynately, jsf component libraries are not fully compatible. That's why JoinFaces has so many [starters.](https://github.com/joinfaces/joinfaces/wiki/JSF-Spring-Boot-Starters)
+
+### 4. Why custom components are not rendered?
+
+[Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
+
+
