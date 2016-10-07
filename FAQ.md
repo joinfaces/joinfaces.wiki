@@ -16,4 +16,9 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 
 [Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
 
+### 5. How to add custom login screen?
+
+[Answer here.](https://github.com/joinfaces/joinfaces-example/issues/58)
+
+
 
