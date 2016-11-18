@@ -1,6 +1,26 @@
-### 1. How to upgrade primefaces themes to 1.0.10?
+### 1. How to configure primefaces themes to 1.0.10?
 
-[Answer here.](https://github.com/joinfaces/joinfaces/issues/161)
+At your pom, add the dependency :
+
+```
+    <dependency>
+        <groupId>org.primefaces.themes</groupId>
+        <artifactId>all-themes</artifactId>
+        <version>1.0.10</version>
+    </dependency>
+```
+
+and enable the repository :
+
+```
+    <repository>  
+        <id>primefaces-maven-repository</id>  
+        <name>PrimeFaces Maven Repository</name>  
+        <url>http://repository.primefaces.org</url>  
+    </repository>
+```
+
+Primefaces themes are not deployed to Maven Central anymore.
 
 ### 2. How to configure phase-listener?
 
