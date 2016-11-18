@@ -13,11 +13,13 @@ At your pom, add the dependency :
 and enable the repository :
 
 ```
-    <repository>  
+    <repositories>  
+      <repository>  
         <id>primefaces-maven-repository</id>  
         <name>PrimeFaces Maven Repository</name>  
         <url>http://repository.primefaces.org</url>  
-    </repository>
+      </repository>
+    </repositories>
 ```
 
 Primefaces themes are not deployed to Maven Central anymore.
