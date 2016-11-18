@@ -1,4 +1,4 @@
-### 1. How to configure primefaces themes to 1.0.10?
+### 1. How to configure [PrimeFaces Community Themes](http://www.primefaces.org/themes)?
 
 At your pom, add the dependency :
 
