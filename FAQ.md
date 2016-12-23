@@ -41,3 +41,7 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 ### 5. Why custom components are not rendered?
 
 [Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
+
+### 6. Is it possible to use joinfaces without declaring joinfaces parent pom?
+
+[Answer here.](https://github.com/joinfaces/joinfaces/issues/230)
