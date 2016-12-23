@@ -36,12 +36,20 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 
 ### 4. How to add custom login screen?
 
-[Answer here.](https://github.com/joinfaces/joinfaces-example/issues/58)
+[Answer.](https://github.com/joinfaces/joinfaces-example/issues/58)
 
 ### 5. Why custom components are not rendered?
 
-[Answer here.](https://github.com/joinfaces/joinfaces/issues/188)
+[Answer.](https://github.com/joinfaces/joinfaces/issues/188)
 
 ### 6. Is it possible to use joinfaces without declaring joinfaces parent pom?
 
-[Answer here.](https://github.com/joinfaces/joinfaces/issues/230)
+[Answer.](https://github.com/joinfaces/joinfaces/issues/230)
+
+### 7. Is it possible to change order of JsfCdiToSpringAutoConfiguration ?
+
+[Answer.](https://github.com/joinfaces/joinfaces/issues/213)
+
+### 8. Custom ResourceHandlerWrapper does not work?
+
+[Answer.](https://github.com/joinfaces/joinfaces/issues/218)
