@@ -53,3 +53,7 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 ### 8. Custom ResourceHandlerWrapper does not work?
 
 [Answer.](https://github.com/joinfaces/joinfaces/issues/218)
+
+### 9. Slow startup time
+
+[Answer.](https://github.com/joinfaces/joinfaces/issues/228)
