@@ -61,5 +61,5 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 ### 10. JSF files location
 [Answer.](https://github.com/joinfaces/joinfaces-example/issues/90)
 
-### 11. JSF Bean testing using JoinFaces and SpringBoot
+### 11. Improved JSF Bean testing using JoinFaces and SpringBoot
 See [JoinFaces Bean Test project by *@larmic*](https://github.com/larmic/joinfaces-bean-test)
