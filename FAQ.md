@@ -57,3 +57,6 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 ### 9. Slow startup time
 
 [Answer.](https://github.com/joinfaces/joinfaces/issues/228)
+
+### 10. JSF files location
+[Answer.](https://github.com/joinfaces/joinfaces-example/issues/90)
