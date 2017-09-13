@@ -1,6 +1,6 @@
 JSF and CDI annotations are automatically supported.
 
-Annotation |
+Annotation | ----
 ------- | ----
 [@NoneScoped](http://docs.oracle.com/javaee/7/api/javax/faces/bean/NoneScoped.html) |
 [@RequestScoped](http://docs.oracle.com/javaee/7/api/javax/enterprise/context/RequestScoped.html) |
