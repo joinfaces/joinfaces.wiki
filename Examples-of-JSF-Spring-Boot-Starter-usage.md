@@ -2,8 +2,8 @@
 
 Application | Starter | Description
 ------------ | ------------- | -------------
-[JoinFaces Example](https://github.com/joinfaces/joinfaces-example) | jsf-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with JAR packaging. It may help you to choose the JSF Spring Boot Starter that fits your needs.
-[JoinFaces Example War](https://github.com/joinfaces/joinfaces-example-war) | jsf-myfaces-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with WAR packaging.
+[JoinFaces Maven Jar Example](https://github.com/joinfaces/joinfaces-maven-jar-example) | jsf-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with JAR packaging. It may help you to choose the JSF Spring Boot Starter that fits your needs.
+[JoinFaces Maven War Example](https://github.com/joinfaces/joinfaces-maven-war-example) | jsf-myfaces-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with WAR packaging.
 [JoinFaces with Gradle](https://github.com/larsgrefer/joinfaces-gradle-example) | jsf-spring-boot-starter | Two examples using gradle built by *@larsgrefer*
 
 ## Examples of using BootsFaces + AngularFaces + PrimeFaces + PrimeFacesExtensions
