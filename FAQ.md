@@ -63,3 +63,7 @@ Unfortynately, jsf component libraries are not fully compatible. That's why Join
 
 ### 11. Improved JSF Bean testing using JoinFaces and SpringBoot
 See [JoinFaces Bean Test project by *@larmic*](https://github.com/larmic/joinfaces-bean-test)
+
+### 12. How to cache resource files?
+
+[Answer.](https://github.com/joinfaces/joinfaces/issues/322)
