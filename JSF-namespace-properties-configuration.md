@@ -16,6 +16,6 @@ standard (javax.faces) | jsf | jsf.PROJECT_STAGE: Development
 [jetty](http://www.eclipse.org/jetty) | jsf.jetty | jsf.jetty.classPathResource: META-INF/resources
 [undertow](http://undertow.io) | jsf.undertow | jsf.undertow.classPathResource: META-INF/resources
 
-Look full [application.yml](https://github.com/joinfaces/joinfaces/blob/master/jsf-spring-boot-autoconfigure/src/test/resources/application-propertyTest.yml) example.
+Look full [application.yml](https://github.com/joinfaces/joinfaces/blob/master/joinfaces-autoconfigure/src/test/resources/application-propertyTest.yml) example.
 
 Additional information in [#22](https://github.com/joinfaces/joinfaces/issues/22)
