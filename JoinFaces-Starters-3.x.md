@@ -10,6 +10,7 @@ undertow-spring-boot-starter | Basic starter for [Undertow 1.4.20](http://undert
 mojarra-spring-boot-starter | Basic starter for [Mojarra 2.2.14](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.2.12](http://myfaces.apache.org/) JSF implementation.
 omnifaces-spring-boot-starter | Utility starter for [OmniFaces 1.14](http://omnifaces.org/) JSF utility library.
+jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces-spring-boot-starter.
 primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.1](http://primefaces.org), and [PrimeFaces Extensions 6.1.1](http://primefaces-extensions.github.io/) JSF Component libraries.
 bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.1.1](http://bootsfaces.net) JSF Component library.
 butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.20](http://butterfaces.org) JSF Component library.
