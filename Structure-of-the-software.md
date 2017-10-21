@@ -13,19 +13,24 @@ module | Description
 
 See what's inside joinfaces starters modules:
 
-module | Description
+Basic Starters | Description
 ------------ | -------------
 [tomcat-spring-boot-starter](../tree/master/joinfaces-starters/tomcat-spring-boot-starter)	| Jsf Spring Boot Starter for [Tomcat](http://tomcat.apache.org).
 [jetty-spring-boot-starter](../tree/master/joinfaces-starters/jetty-spring-boot-starter)	| Jsf Spring Boot Starter for [Jetty](http://www.eclipse.org/jetty).
 [undertow-spring-boot-starter](../tree/master/joinfaces-starters/undertow-spring-boot-starter) | Jsf Spring Boot Starter for [Undertow](http://undertow.io).
-
 [myfaces-spring-boot-starter](../tree/master/joinfaces-starters/myfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [MyFaces](http://myfaces.apache.org/).
 [mojarra-spring-boot-starter](../tree/master/joinfaces-starters/mojarra-spring-boot-starter)	| Jsf Spring Boot Starter for [Mojarra](https://javaserverfaces.java.net/).
 
+Utility Starters | Description
+------------ | -------------
 [omnifaces-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces-spring-boot-starter)	| Jsf Spring Boot Starter for [OmniFaces](http://omnifaces.org/).
 
+Meta Starters | Description
+------------ | -------------
 [jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Jsf Spring Boot Starter for [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces](http://omnifaces.org).
 
+Component Starters | Description
+------------ | -------------
 [primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Jsf Spring Boot Starter for [PrimeFaces](http://primefaces.org).
 [bootsfaces-spring-boot-starter](../tree/master/joinfaces-starters/bootsfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [BootsFaces](http://bootsfaces.net).
 [butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [ButterFaces](http://butterfaces.org).
