@@ -19,7 +19,7 @@
 - Follow JoinFaces checkstyle.
 - See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/main/java/org/joinfaces/autoconfigure/bootsfaces) as good library example. Of course, don't forget [test](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/test/java/org/joinfaces/autoconfigure/bootsfaces).
 
-## 3. Create six jsf library spring boot starters
+## 3. Create spring boot starter
 
 - Add spring boot starter to **modules** section of joinfaces-starters/pom.xml
 - Create pom.xml adding all of required dependencies to use the library.
