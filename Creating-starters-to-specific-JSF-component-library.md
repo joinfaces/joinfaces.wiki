@@ -23,7 +23,7 @@
 
 - Add spring boot starter to **modules** section of joinfaces-starters/pom.xml
 - Create pom.xml adding all of required dependencies to use the library.
-- Test compatibility with default libraries [OmniFaces](http://omnifaces.org).
+- Test compatibility with utility library [OmniFaces](http://omnifaces.org).
 - See [BootsFaces Starter](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-starters/bootsfaces-spring-boot-starter) as good library example.
 
 ## 4. Create example using the new starter and library components
