@@ -27,9 +27,9 @@ Utility Starters | Description
 
 Meta Starters | Description
 ------------ | -------------
-[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Jsf Spring Boot Starter for [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces](http://omnifaces.org).
+[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Jsf Spring Boot Starter that pulls [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces](http://omnifaces.org) starters.
 
-Component Starters | Description
+Component Starters (pulls jsf-spring-boot-starter) | Description
 ------------ | -------------
 [primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Jsf Spring Boot Starter for [PrimeFaces](http://primefaces.org).
 [bootsfaces-spring-boot-starter](../tree/master/joinfaces-starters/bootsfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [BootsFaces](http://bootsfaces.net).
