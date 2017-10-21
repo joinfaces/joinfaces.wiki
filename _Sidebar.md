@@ -6,10 +6,10 @@ Documentation
 
 * [Examples](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JSF-Spring-Boot-Starter-usage)
 * [JSF Spring Boot Starters](https://github.com/joinfaces/joinfaces/wiki/JSF-Spring-Boot-Starters)
+* [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [JSF Configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
 * [JSF and CDI annotations](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
 * [Spring Security JSF Facelet Tag](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
-* [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [Using WAR packaging](https://github.com/joinfaces/joinfaces/issues/77)
