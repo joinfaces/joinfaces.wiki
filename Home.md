@@ -33,4 +33,4 @@ Development
 * [Getting Help](https://github.com/joinfaces/joinfaces/wiki/Getting-Help)
 * [Contributing](https://github.com/joinfaces/joinfaces/wiki/Contributing)
 * [Structure of the software](https://github.com/joinfaces/joinfaces/wiki/Structure-of-the-software)
-* [Creating starters to specific JSF component library](https://github.com/joinfaces/joinfaces/wiki/Creating-starters-to-specific-JSF-component-library)
+* [Creating JSF Starters](https://github.com/joinfaces/joinfaces/wiki/Creating-Spring-Boot-Starter-to-specific-JSF-component-library)
