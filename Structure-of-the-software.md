@@ -31,7 +31,7 @@ Meta Starters | Description
 
 Component Starters (pulls jsf-spring-boot-starter) | Description
 ------------ | -------------
-[primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Jsf Spring Boot Starter for [PrimeFaces](http://primefaces.org).
+[primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Jsf Spring Boot Starter for [PrimeFaces](http://primefaces.org) and [PrimeFaces Extensions](http://primefaces-extensions.github.io/).
 [bootsfaces-spring-boot-starter](../tree/master/joinfaces-starters/bootsfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [BootsFaces](http://bootsfaces.net).
 [butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [ButterFaces](http://butterfaces.org).
 [richfaces-spring-boot-starter](../tree/master/joinfaces-starters/richfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [RichFaces](https://github.com/richfaces/richfaces).
