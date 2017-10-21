@@ -11,8 +11,8 @@ mojarra-spring-boot-starter | Basic starter for [Mojarra 2.2.14](https://javaser
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.2.12](http://myfaces.apache.org/) JSF implementation.
 omnifaces-spring-boot-starter | Utility starter for [OmniFaces 1.14](http://omnifaces.org/) JSF utility library.
 jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces-spring-boot-starter.
-primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.1](http://primefaces.org), and [PrimeFaces Extensions 6.1.1](http://primefaces-extensions.github.io/) JSF Component libraries.
-bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.1.1](http://bootsfaces.net) JSF Component library.
-butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.20](http://butterfaces.org) JSF Component library.
-richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. 
-angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library.
+primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.1](http://primefaces.org), and [PrimeFaces Extensions 6.1.1](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
+bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.1.1](http://bootsfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
+butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.20](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
+richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
+angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
