@@ -17,7 +17,7 @@
 - If necessary, create faces-config.xml to add some jsf configuration.
 - Tests should be included.
 - Follow JoinFaces checkstyle.
-- See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/main/java/org/joinfaces/bootsfaces) as good library example. Of course, don't forget [test](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/test/java/org/joinfaces/bootsfaces).
+- See [BootsFaces Autoconfigure](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/main/java/org/joinfaces/autoconfigure/bootsfaces) as good library example. Of course, don't forget [test](https://github.com/joinfaces/joinfaces/tree/master/joinfaces-autoconfigure/src/test/java/org/joinfaces/autoconfigure/bootsfaces).
 
 ## 3. Create six jsf library spring boot starters
 
