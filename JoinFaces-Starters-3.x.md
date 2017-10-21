@@ -1,0 +1,17 @@
+There are twelve four JoinFaces Spring Boot Starters available: six basic starters, one utility starter, one meta starter and five component starters. 
+
+You can use the table below to discover the starter that fits your needs.
+
+Starter | Description
+------------ | ------------- 
+tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.20](http://tomcat.apache.org/) servlet container.
+jetty-spring-boot-starter | Basic starter for [Jetty 9.4.6](http://www.eclipse.org/jetty) servlet container. 
+undertow-spring-boot-starter | Basic starter for [Undertow 1.4.20](http://undertow.io) servlet container.
+mojarra-spring-boot-starter | Basic starter for [Mojarra 2.2.14](https://javaserverfaces.java.net/) JSF implementation.
+myfaces-spring-boot-starter | Basic starter for [MyFaces 2.2.12](http://myfaces.apache.org/) JSF implementation.
+omnifaces-spring-boot-starter | Utility starter for [OmniFaces 1.14](http://omnifaces.org/) JSF utility library.
+primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.1](http://primefaces.org), and [PrimeFaces Extensions 6.1.1](http://primefaces-extensions.github.io/) JSF Component libraries.
+bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.1.1](http://bootsfaces.net) JSF Component library.
+butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.20](http://butterfaces.org) JSF Component library.
+richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. 
+angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library.
