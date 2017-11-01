@@ -7,7 +7,7 @@ Starter | Description
 tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.23](http://tomcat.apache.org/) servlet container.
 jetty-spring-boot-starter | Basic starter for [Jetty 9.4.7](http://www.eclipse.org/jetty) servlet container. 
 undertow-spring-boot-starter | Basic starter for [Undertow 1.4.20](http://undertow.io) servlet container.
-mojarra-spring-boot-starter | Basic starter for [Mojarra 2.2.14](https://javaserverfaces.java.net/) JSF implementation.
+mojarra-spring-boot-starter | Basic starter for [Mojarra 2.2.15](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.2.12](http://myfaces.apache.org/) JSF implementation.
 omnifaces-spring-boot-starter | Utility starter for [OmniFaces 1.14](http://omnifaces.org/) JSF utility library.
 jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces-spring-boot-starter.
