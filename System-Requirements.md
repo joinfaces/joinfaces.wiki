@@ -6,4 +6,4 @@ You can use JoinFaces with [Java 6](http://java.com) using some additional confi
 
 # JoinFaces 3.x
 
-By default, JoinFaces 3.x requires [Java 8](http://java.com) and [Spring Boot 2.0.0.M5](http://projects.spring.io/spring-boot/) or above.
+By default, JoinFaces 3.x requires [Java 8](http://java.com) and [Spring Boot 2.0.0.M6](http://projects.spring.io/spring-boot/) or above.
