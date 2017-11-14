@@ -5,8 +5,8 @@ General
 Documentation
 
 * [Examples](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JSF-Spring-Boot-Starter-usage)
-* [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
 * [JoinFaces Starters 3.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-3.x)
+* [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
 * [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [JSF Configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
 * [JSF and CDI annotations](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
