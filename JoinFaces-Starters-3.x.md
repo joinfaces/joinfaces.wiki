@@ -13,6 +13,6 @@ omnifaces-spring-boot-starter | Utility starter for [OmniFaces 1.14.1](http://om
 jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces-spring-boot-starter.
 primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.1](http://primefaces.org), and [PrimeFaces Extensions 6.1.1](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
 bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http://bootsfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
-butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.22](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
+butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.24](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
 richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
 angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
