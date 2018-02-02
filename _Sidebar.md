@@ -1,4 +1,4 @@
-General
+# General
 
 * [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
 
