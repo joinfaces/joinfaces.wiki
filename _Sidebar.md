@@ -2,7 +2,7 @@
 
 * [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
 
-Documentation
+# Documentation
 
 * [Examples](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JSF-Spring-Boot-Starter-usage)
 * [JoinFaces Starters 3.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-3.x)
@@ -15,7 +15,7 @@ Documentation
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [Using WAR packaging](https://github.com/joinfaces/joinfaces/issues/77)
 
-Development
+# Development
 
 * [Getting Help](https://github.com/joinfaces/joinfaces/wiki/Getting-Help)
 * [Contributing](https://github.com/joinfaces/joinfaces/wiki/Contributing)
