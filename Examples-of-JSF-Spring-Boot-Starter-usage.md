@@ -1,4 +1,4 @@
-## Examples of using PrimeFaces + PrimeFacesExtensions
+## PrimeFaces + PrimeFacesExtensions
 
 Application | Starter | Description
 ------------ | ------------- | -------------
@@ -6,7 +6,7 @@ Application | Starter | Description
 [JoinFaces Maven War Example](https://github.com/joinfaces/joinfaces-maven-war-example) | jsf-myfaces-spring-boot-starter | Single page application using Spring Security, OmniFaces, PrimeFaces and PrimeFaces Extensions with WAR packaging.
 [JoinFaces with Gradle](https://github.com/larsgrefer/joinfaces-gradle-example) | jsf-spring-boot-starter | Two examples using gradle built by *@larsgrefer*
 
-## Examples of using BootsFaces + PrimeFaces
+## BootsFaces + PrimeFaces
 
 Application | Starter | Description
 ------------ | ------------- | -------------
@@ -16,7 +16,7 @@ Application | Starter | Description
 [Responsive](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of Responsive Design BootsFaces Examples.
 [ModalDialogs](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
 
-## Examples of using ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
+## ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
 
 Application | Starter | Description
 ------------ | ------------- | -------------
@@ -24,13 +24,13 @@ Application | Starter | Description
 [ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
 [ButterFaces with PrimeFaces Integration](https://github.com/joinfaces/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
 
-## Examples of using BootsFaces + AngularFaces + PrimeFaces
+## BootsFaces + AngularFaces + PrimeFaces
 
 Application | Starter | Description
 ------------ | ------------- | -------------
 [PanelGrid](https://github.com/joinfaces/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
 
-## Examples of using RichFaces
+## RichFaces
 
 Application | Starter | Description
 ------------ | ------------- | -------------
