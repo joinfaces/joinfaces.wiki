@@ -16,13 +16,23 @@ Application | Starter | Description
 [Responsive](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ResponsiveDesignJSBS) | jsf-jetty-myfaces-bootsfaces-spring-boot-starter | Fork of Responsive Design BootsFaces Examples.
 [ModalDialogs](https://github.com/joinfaces/BootsFaces-Examples/tree/master/ModalDialogsJSBS) | jsf-undertow-bootsfaces-spring-boot-starter | Fork of ModalDialogs BootsFaces Examples.
 
-## ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
+## ButterFaces
 
 Application | Starter | Description
 ------------ | ------------- | -------------
 [ButterFaces on Spring Boot using JoinFaces](https://github.com/ButterFaces/spring-boot-joinfaces) | jsf-butterfaces-spring-boot-starter | ButterFaces on Spring Boot using JoinFaces.
-[ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
+
+## ButterFaces + PrimeFaces
+
+Application | Starter | Description
+------------ | ------------- | -------------
 [ButterFaces with PrimeFaces Integration](https://github.com/joinfaces/primefaces-integration) | jsf-myfaces-butterfaces-spring-boot-starter | Integration between ButterFaces and PrimeFaces.
+
+## ButterFaces + BootsFaces
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[ButterFaces with BootsFaces Integration](https://github.com/joinfaces/bootsfaces-integration) | jsf-butterfaces-spring-boot-starter | Integration between ButterFaces and BootsFaces.
 
 ## BootsFaces + AngularFaces + PrimeFaces
 
