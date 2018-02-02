@@ -18,6 +18,8 @@ Application | Starter | Description
 
 ## Examples of using BootsFaces + AngularFaces + PrimeFaces
 
+Application | Starter | Description
+------------ | ------------- | -------------
 [PanelGrid](https://github.com/joinfaces/BootsFaces-Examples/tree/master/PanelGridJSBS) | jsf-undertow-myfaces-bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
 
 ## Examples of using ButterFaces + BootsFaces + PrimeFaces + PrimeFacesExtensions
