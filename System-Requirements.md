@@ -9,9 +9,9 @@ By default, JoinFaces 3.x requires:
 JoinFaces 3.x supports:
 
 * [PrimeFaces 4.x, 5.x and 6.x](https://www.primefaces.org/)
-* [BootsFaces 1.1.x](http://bootsfaces.net/)
+* [BootsFaces 1.2.x](http://bootsfaces.net/)
 * [ButterFaces 2.1.x](http://butterfaces.org/)
-* [OmniFaces 1.14](https://omnifaces.org)
+* [OmniFaces 1.14.1](https://omnifaces.org)
 * [RichFaces 4.5.x](https://github.com/richfaces/richfaces)
 * [AngularFaces 2.1.x](http://angularfaces.net/)
 
