@@ -1,0 +1,1 @@
+This document is meant to help you migrate your application to JoinFaces 3.0.0 by providing thematic sections.
