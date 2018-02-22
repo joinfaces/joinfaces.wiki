@@ -2,7 +2,7 @@
   - **Library** homepage
   - **Library** source code
 
-## 1. Change joinfaces-parent pom.xml 
+## 1. Change joinfaces-dependency pom.xml 
 - Include **dependencyManagement** of the library.
 - Use **property to define library version**. 
 - Use the **lastest stable** version of the library.
