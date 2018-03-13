@@ -1,6 +1,10 @@
-There are twelve four JoinFaces Spring Boot Starters available: six basic starters, one utility starter, one meta starter and five component starters. 
+There are twelve four JoinFaces Spring Boot Starters available: six basic starters, one utility starter, one meta starter and five component starters.
 
-You can use the table below to discover the starter that fits your needs.
+While most of the starters can be combined, some starters are mutually exclusive:
+- `tomcat-spring-boot-starter`, `jetty-spring-boot-starter` and `undertow-spring-boot-starter`
+- `mojarra-spring-boot-starter`, `myfaces-spring-boot-starter`
+
+You can use the table below to discover the starters that fits your needs.
 
 Starter | Description
 ------------ | ------------- 
@@ -16,3 +20,42 @@ bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http:/
 butterfaces-spring-boot-starter | Component starter for [ButterFaces 2.1.24](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
 richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
 angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
+
+## Not using Tomcat or Mojarra
+The `jsf-spring-boot-starter` pulls tomcat and mojarra as defaults. If you want to change this, you have to exclude one starter and pull another one instead.
+
+The principle behind this is the same as described here:
+- https://docs.spring.io/spring-boot/docs/2.0.0.RELEASE/reference/htmlsingle/#howto-use-another-web-server
+- https://docs.spring.io/spring-boot/docs/2.0.0.RELEASE/reference/htmlsingle/#howto-configure-log4j-for-logging
+
+### Example: Using MyFaces instead of Mojarra
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.joinfaces</groupId>
+        <artifactId>jsf-spring-boot-starter</artifactId>
+        <exclusions>
+            <exclusion>
+                <groupId>org.joinfaces</groupId>
+                <artifactId>mojarra-spring-boot-starter</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
+    <dependency>
+        <groupId>org.joinfaces</groupId>
+        <artifactId>myfaces-spring-boot-starter</artifactId>
+    </dependency>
+</dependencies>
+```
+
+```gradle
+dependencies {
+    compile ("org.joinfaces:jsf-spring-boot-starter") {
+        exclude module: "mojarra-spring-boot-starter"
+    }
+    compile "org.joinfaces:myfaces-spring-boot-starter"
+    // ...
+}
+```
+
