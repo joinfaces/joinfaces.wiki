@@ -16,24 +16,26 @@ See what's inside joinfaces starters modules:
 
 Basic Starters | Description
 ------------ | -------------
-[tomcat-spring-boot-starter](../tree/master/joinfaces-starters/tomcat-spring-boot-starter)	| Jsf Spring Boot Starter for [Tomcat](http://tomcat.apache.org).
-[jetty-spring-boot-starter](../tree/master/joinfaces-starters/jetty-spring-boot-starter)	| Jsf Spring Boot Starter for [Jetty](http://www.eclipse.org/jetty).
-[undertow-spring-boot-starter](../tree/master/joinfaces-starters/undertow-spring-boot-starter) | Jsf Spring Boot Starter for [Undertow](http://undertow.io).
-[myfaces-spring-boot-starter](../tree/master/joinfaces-starters/myfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [MyFaces](http://myfaces.apache.org/).
-[mojarra-spring-boot-starter](../tree/master/joinfaces-starters/mojarra-spring-boot-starter)	| Jsf Spring Boot Starter for [Mojarra](https://javaserverfaces.java.net/).
+[tomcat-spring-boot-starter](../tree/master/joinfaces-starters/tomcat-spring-boot-starter)	| Joinfaces Starter for [Tomcat](http://tomcat.apache.org).
+[jetty-spring-boot-starter](../tree/master/joinfaces-starters/jetty-spring-boot-starter)	| Joinfaces Starter for [Jetty](http://www.eclipse.org/jetty).
+[undertow-spring-boot-starter](../tree/master/joinfaces-starters/undertow-spring-boot-starter) | Joinfaces Starter for [Undertow](http://undertow.io).
+[myfaces-spring-boot-starter](../tree/master/joinfaces-starters/myfaces-spring-boot-starter)	| Joinfaces Starter for [MyFaces](http://myfaces.apache.org/).
+[mojarra-spring-boot-starter](../tree/master/joinfaces-starters/mojarra-spring-boot-starter)	| Joinfaces Starter for [Mojarra](https://javaserverfaces.java.net/).
+[weld-spring-boot-starter](../tree/master/joinfaces-starters/weld-spring-boot-starter)	| Joinfaces Starter for [Weld](http://weld.cdi-spec.org/).
 
 Utility Starters | Description
 ------------ | -------------
-[omnifaces-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces-spring-boot-starter)	| Jsf Spring Boot Starter for [OmniFaces](http://omnifaces.org/).
+[omnifaces1-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces1-spring-boot-starter)	| Joinfaces Starter for [OmniFaces 1.x](http://omnifaces.org/).
+[omnifaces3-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces3-spring-boot-starter)	| Joinfaces Starter for [OmniFaces 3.x](http://omnifaces.org/).
 
 Meta Starters | Description
 ------------ | -------------
-[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Jsf Spring Boot Starter that pulls [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces](http://omnifaces.org) starters.
+[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Joinfaces Starter that pulls [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces 1](http://omnifaces.org) starters.
 
 Component Starters (pulls jsf-spring-boot-starter) | Description
 ------------ | -------------
-[primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Jsf Spring Boot Starter for [PrimeFaces](http://primefaces.org) and [PrimeFaces Extensions](http://primefaces-extensions.github.io/).
-[bootsfaces-spring-boot-starter](../tree/master/joinfaces-starters/bootsfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [BootsFaces](http://bootsfaces.net).
-[butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [ButterFaces](http://butterfaces.org).
-[richfaces-spring-boot-starter](../tree/master/joinfaces-starters/richfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [RichFaces](https://github.com/richfaces/richfaces).
-[angularfaces-spring-boot-starter](../tree/master/joinfaces-starters/angularfaces-spring-boot-starter)	| Jsf Spring Boot Starter for [AngularFaces](http://angularfaces.net).
+[primefaces-spring-boot-starter](../tree/master/joinfaces-starters/primefaces-spring-boot-starter)	| Joinfaces Starter for [PrimeFaces](http://primefaces.org) and [PrimeFaces Extensions](http://primefaces-extensions.github.io/).
+[bootsfaces-spring-boot-starter](../tree/master/joinfaces-starters/bootsfaces-spring-boot-starter)	| Joinfaces Starter for [BootsFaces](http://bootsfaces.net).
+[butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Joinfaces Starter for [ButterFaces](http://butterfaces.org).
+[richfaces-spring-boot-starter](../tree/master/joinfaces-starters/richfaces-spring-boot-starter)	| Joinfaces Starter for [RichFaces](https://github.com/richfaces/richfaces).
+[angularfaces-spring-boot-starter](../tree/master/joinfaces-starters/angularfaces-spring-boot-starter)	| Joinfaces Starter for [AngularFaces](http://angularfaces.net).
