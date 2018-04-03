@@ -15,7 +15,7 @@ mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.3](https://javaserv
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.3.0](http://myfaces.apache.org/) JSF implementation.
 omnifaces1-spring-boot-starter | Utility starter for [OmniFaces 1.14.1](http://omnifaces.org/) JSF utility library.
 omnifaces3-spring-boot-starter | Utility starter for [OmniFaces 3.0](http://omnifaces.org/) JSF utility library. Pulls weld-spring-boot-starter.
-jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces-spring-boot-starter.
+jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces1-spring-boot-starter.
 primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.2](http://primefaces.org), and [PrimeFaces Extensions 6.2.3](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
 bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http://bootsfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
 butterfaces-spring-boot-starter | Component starter for [ButterFaces 3.0.1](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
