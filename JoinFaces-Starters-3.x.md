@@ -8,9 +8,9 @@ You can use the table below to discover the starters that fits your needs.
 
 Starter | Description
 ------------ | ------------- 
-tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.28](http://tomcat.apache.org/) servlet container.
-jetty-spring-boot-starter | Basic starter for [Jetty 9.4.8](http://www.eclipse.org/jetty) servlet container. 
-undertow-spring-boot-starter | Basic starter for [Undertow 1.4.22](http://undertow.io) servlet container.
+tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.29](http://tomcat.apache.org/) servlet container.
+jetty-spring-boot-starter | Basic starter for [Jetty 9.4.9](http://www.eclipse.org/jetty) servlet container. 
+undertow-spring-boot-starter | Basic starter for [Undertow 1.4.23](http://undertow.io) servlet container.
 mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.3](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.3.0](http://myfaces.apache.org/) JSF implementation.
 weld-spring-boot-starter | Basic starter for [Weld 3.0.3](http://weld.cdi-spec.org/) CDI Reference Implementation.
