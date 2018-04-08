@@ -40,3 +40,7 @@ Component Starters (pulls jsf-spring-boot-starter) | Description
 [butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Joinfaces Starter for [ButterFaces](http://butterfaces.org).
 [richfaces-spring-boot-starter](../tree/master/joinfaces-starters/richfaces-spring-boot-starter)	| Joinfaces Starter for [RichFaces](https://github.com/richfaces/richfaces).
 [angularfaces-spring-boot-starter](../tree/master/joinfaces-starters/angularfaces-spring-boot-starter)	| Joinfaces Starter for [AngularFaces](http://angularfaces.net).
+
+Extra Starters (pulls rewrite-spring-boot-starter) | Description
+------------ | -------------
+[rewrite-spring-boot-starter](../tree/master/joinfaces-starters/rewrite-spring-boot-starter)	| Joinfaces Starter for [Ocpsoft Rewrite](https://www.ocpsoft.org/rewrite/).
