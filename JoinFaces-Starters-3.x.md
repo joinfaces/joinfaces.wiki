@@ -4,14 +4,14 @@ While most of the starters can be combined, some starters are mutually exclusive
 - `tomcat-spring-boot-starter`, `jetty-spring-boot-starter` and `undertow-spring-boot-starter`
 - `mojarra-spring-boot-starter`, `myfaces-spring-boot-starter`
 
-You can use the table below to discover the starters that fits your needs.
+You can use the table below to discover the starters that fit your needs.
 
 Starter | Description
 ------------ | ------------- 
 tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.29](http://tomcat.apache.org/) servlet container.
 jetty-spring-boot-starter | Basic starter for [Jetty 9.4.9](http://www.eclipse.org/jetty) servlet container. 
 undertow-spring-boot-starter | Basic starter for [Undertow 1.4.23](http://undertow.io) servlet container.
-mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.3](https://javaserverfaces.java.net/) JSF implementation.
+mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.4](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.3.0](http://myfaces.apache.org/) JSF implementation.
 weld-spring-boot-starter | Basic starter for [Weld 3.0.3](http://weld.cdi-spec.org/) CDI Reference Implementation.
 omnifaces1-spring-boot-starter | Utility starter for [OmniFaces 1.14.1](http://omnifaces.org/) JSF utility library.
