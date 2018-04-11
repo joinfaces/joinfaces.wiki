@@ -1,4 +1,4 @@
-There are fifteen JoinFaces Starters available: six basic starters, two utility starters, one meta starter, five component starters and one extra starter.
+There are sixteen JoinFaces Starters available: six basic starters, two utility starters, one meta starter, five component starters, one theme starter and one extra starter.
 
 While most of the starters can be combined, some starters are mutually exclusive:
 - `tomcat-spring-boot-starter`, `jetty-spring-boot-starter` and `undertow-spring-boot-starter`
@@ -22,6 +22,7 @@ bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http:/
 butterfaces-spring-boot-starter | Component starter for [ButterFaces 3.0.1](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
 richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
 angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
+adminfaces-spring-boot-starter | Template and Theme starter for [AdminFaces 1.0.0-RC13](http://adminfaces.github.io/site/). Pulls primefaces-spring-boot-starter.
 rewrite-spring-boot-starter | Extra starter for [Ocpsoft Rewrite 3.4.2](https://github.com/ocpsoft/rewrite) URL Rewriting Tool.
 
 ## Not using Tomcat or Mojarra
