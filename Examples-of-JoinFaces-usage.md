@@ -41,6 +41,12 @@ Application | Starter | Description
 ------------ | ------------- | -------------
 [PanelGrid](https://github.com/joinfaces/BootsFaces-Examples/tree/master/PanelGridJSBS) | bootsfaces-spring-boot-starter | Fork of PanelGrid BootsFaces Examples.
 
+## AdminFaces + PrimeFaces
+
+Application | Starter | Description
+------------ | ------------- | -------------
+[Admin Boot](https://github.com/adminfaces/admin-boot) | adminfaces-spring-boot-starter | AdminFaces and SpringBoot integration via JoinFaces.
+
 ## RichFaces
 
 Application | Starter | Description
