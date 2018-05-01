@@ -21,7 +21,7 @@ to:
     <parent>
         <groupId>org.joinfaces</groupId>
         <artifactId>joinfaces-parent</artifactId>
-        <version>3.0.0.RC1</version>
+        <version>3.2.0</version>
         <relativePath/>
     </parent>
 ```
