@@ -11,7 +11,7 @@
 * [JSF Configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
 * [JSF and CDI annotations](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
 * [Spring Security JSF Facelet Tag](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
-* [Migration v2 → v3](JoinFaces3MigrationGuide)
+* [Migration v2 → v3](JoinFaces-3-Migration-Guide)
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [Using WAR packaging](https://github.com/joinfaces/joinfaces/issues/77)
