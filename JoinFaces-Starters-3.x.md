@@ -13,7 +13,7 @@ jetty-spring-boot-starter | Basic starter for [Jetty 9.4.9](http://www.eclipse.o
 undertow-spring-boot-starter | Basic starter for [Undertow 1.4.23](http://undertow.io) servlet container.
 mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.4](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.3.1](http://myfaces.apache.org/) JSF implementation.
-weld-spring-boot-starter | Basic starter for [Weld 3.0.3](http://weld.cdi-spec.org/) CDI Reference Implementation.
+weld-spring-boot-starter | Basic starter for [Weld 3.0.4](http://weld.cdi-spec.org/) CDI Reference Implementation.
 omnifaces1-spring-boot-starter | Utility starter for [OmniFaces 1.14.1](http://omnifaces.org/) JSF utility library.
 omnifaces3-spring-boot-starter | Utility starter for [OmniFaces 3.1](http://omnifaces.org/) JSF utility library. Pulls weld-spring-boot-starter.
 jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces1-spring-boot-starter.
