@@ -11,7 +11,7 @@ The following annotations can be used to mark the scope of the used Spring beans
 - [`@org.springframework.web.context.annotation.SessionScope`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/context/annotation/SessionScope.html) or [`@org.springframework.context.annotation.Scope("session")`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/context/annotation/Scope.html)
 - [`@org.springframework.context.annotation.Scope("view")`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/context/annotation/Scope.html)
 
-### Old JSF Scope annotations
+### Old JSF Scope annotations (JSF <= 2.1)
 
 - [`@javax.faces.bean.ApplicationScoped`](https://docs.oracle.com/javaee/7/api/javax/faces/bean/ApplicationScoped.html) (mapped to Spring's `application` scope)
 - [`@javax.faces.bean.NoneScoped`](https://docs.oracle.com/javaee/7/api/javax/faces/bean/NoneScoped.html) (mapped to Spring's `prototype` scope)
@@ -19,7 +19,7 @@ The following annotations can be used to mark the scope of the used Spring beans
 - [`@javax.faces.bean.SessionScoped`](https://docs.oracle.com/javaee/7/api/javax/faces/bean/SessionScoped.html) (mapped to Spring's `session` scope)
 - [`@javax.faces.bean.ViewScoped`](https://docs.oracle.com/javaee/7/api/javax/faces/bean/ViewScoped.html) (mapped to Joinfaces' `view` scope)
 
-### New JSF Scope annotation
+### New JSF Scope annotation (JSF >= 2.2)
 
 -  [`@javax.faces.view.ViewScoped`](https://docs.oracle.com/javaee/7/api/javax/faces/view/ViewScoped.html) (mapped to Joinfaces' `view` scope)
 
