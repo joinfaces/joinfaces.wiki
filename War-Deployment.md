@@ -12,4 +12,6 @@ Deploying a Joinfaces' based application to an servlet-only container like Apach
 - https://github.com/joinfaces/joinfaces-gradle-war-example
 - https://github.com/joinfaces/joinfaces-maven-war-example
 
+A more detailed discussion about this topic can be found here: https://github.com/joinfaces/joinfaces/issues/77
+
 # Full Java-EE containers
