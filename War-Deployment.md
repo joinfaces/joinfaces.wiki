@@ -15,3 +15,10 @@ Deploying a Joinfaces' based application to an servlet-only container like Apach
 A more detailed discussion about this topic can be found here: https://github.com/joinfaces/joinfaces/issues/77
 
 # Full Java-EE containers
+
+Building a Joinfaces application which can be deployed to a full Java-EE container like Glassfish or WildFly requires a more complex dependency setup. Not only the apis and implementations for Servlet and JSP are provided by these containers, but also for JSTL, CDI and JSF itself. Therefore many dependencies must be marked as provided.
+
+More information and an example configuration for this can be found here:
+
+- https://github.com/joinfaces/joinfaces/issues/475#issuecomment-388591075
+- https://github.com/joinfaces/joinfaces/issues/475#issuecomment-389685545
