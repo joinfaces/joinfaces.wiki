@@ -14,7 +14,7 @@
 * [Migration v2 → v3](JoinFaces-3-Migration-Guide)
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
-* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/War-Deployment)
+* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
 
 # Development
 
