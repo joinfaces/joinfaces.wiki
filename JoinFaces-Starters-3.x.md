@@ -11,18 +11,18 @@ Starter | Description
 tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.31](http://tomcat.apache.org/) servlet container.
 jetty-spring-boot-starter | Basic starter for [Jetty 9.4.11](http://www.eclipse.org/jetty) servlet container. 
 undertow-spring-boot-starter | Basic starter for [Undertow 1.4.25](http://undertow.io) servlet container.
-mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.5](https://javaserverfaces.java.net/) JSF implementation.
+mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.7](https://javaserverfaces.java.net/) JSF implementation.
 myfaces-spring-boot-starter | Basic starter for [MyFaces 2.3.1](http://myfaces.apache.org/) JSF implementation.
-weld-spring-boot-starter | Basic starter for [Weld 3.0.4](http://weld.cdi-spec.org/) CDI Reference Implementation.
+weld-spring-boot-starter | Basic starter for [Weld 3.0.5](http://weld.cdi-spec.org/) CDI Reference Implementation.
 omnifaces1-spring-boot-starter | Utility starter for [OmniFaces 1.14.1](http://omnifaces.org/) JSF utility library.
-omnifaces3-spring-boot-starter | Utility starter for [OmniFaces 3.1](http://omnifaces.org/) JSF utility library. Pulls weld-spring-boot-starter.
+omnifaces3-spring-boot-starter | Utility starter for [OmniFaces 3.2](http://omnifaces.org/) JSF utility library. Pulls weld-spring-boot-starter.
 jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mojarra-spring-boot-starter and omnifaces1-spring-boot-starter.
-primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.2](http://primefaces.org), and [PrimeFaces Extensions 6.2.4](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
+primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.2](http://primefaces.org), and [PrimeFaces Extensions 6.2.8](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
 bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http://bootsfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
-butterfaces-spring-boot-starter | Component starter for [ButterFaces 3.0.2](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
+butterfaces-spring-boot-starter | Component starter for [ButterFaces 3.0.5](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
 richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
 angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
-adminfaces-spring-boot-starter | Template and Theme starter for [AdminFaces 1.0.0-RC15](http://adminfaces.github.io/site/). Pulls primefaces-spring-boot-starter.
+adminfaces-spring-boot-starter | Template and Theme starter for [AdminFaces 1.0.0-RC18](http://adminfaces.github.io/site/). Pulls primefaces-spring-boot-starter.
 rewrite-spring-boot-starter | Extra starter for [Ocpsoft Rewrite 3.4.2](https://github.com/ocpsoft/rewrite) URL Rewriting Tool.
 
 ## Not using Tomcat or Mojarra
