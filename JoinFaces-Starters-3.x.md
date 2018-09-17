@@ -8,7 +8,7 @@ You can use the table below to discover the starters that fit your needs.
 
 Starter | Description
 ------------ | ------------- 
-tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.31](http://tomcat.apache.org/) servlet container.
+tomcat-spring-boot-starter | Basic starter for [Tomcat 8.5.34](http://tomcat.apache.org/) servlet container.
 jetty-spring-boot-starter | Basic starter for [Jetty 9.4.11](http://www.eclipse.org/jetty) servlet container. 
 undertow-spring-boot-starter | Basic starter for [Undertow 1.4.25](http://undertow.io) servlet container.
 mojarra-spring-boot-starter | Basic starter for [Mojarra 2.3.7](https://javaserverfaces.java.net/) JSF implementation.
