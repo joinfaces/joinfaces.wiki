@@ -12,6 +12,7 @@ JoinFaces 3.x supports:
 * [BootsFaces 1.2.x](http://bootsfaces.net/)
 * [ButterFaces 2.1.x](http://butterfaces.org/)
 * [OmniFaces 1.14.1](https://omnifaces.org)
+* [AdminFaces 1.0.x](https://adminfaces.github.io/site/)
 * [IceFaces 4.3.x](http://www.icesoft.org/java/projects/ICEfaces/overview.jsf)
 * [RichFaces 4.5.x](https://github.com/richfaces/richfaces)
 * [AngularFaces 2.1.x](http://angularfaces.net/)
