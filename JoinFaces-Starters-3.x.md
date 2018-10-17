@@ -20,6 +20,7 @@ jsf-spring-boot-starter | Meta starter that pulls tomcat-spring-boot-starter, mo
 primefaces-spring-boot-starter | Component starter for [PrimeFaces 6.2](http://primefaces.org), and [PrimeFaces Extensions 6.2.9](http://primefaces-extensions.github.io/) JSF Component libraries. Pulls jsf-spring-boot-starter.
 bootsfaces-spring-boot-starter | Component starter for [BootsFaces 1.2.0](http://bootsfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
 butterfaces-spring-boot-starter | Component starter for [ButterFaces 3.0.6](http://butterfaces.org) JSF Component library. Pulls jsf-spring-boot-starter.
+icefaces-spring-boot-starter | Component starter for [IceFaces 4.3.0](http://www.icesoft.org/java/projects/ICEfaces/overview.jsf) JSF Component library. Pulls jsf-spring-boot-starter.
 richfaces-spring-boot-starter | Component starter for [RichFaces 4.5.17.Final](https://github.com/richfaces/richfaces) JSF Component library. Pulls jsf-spring-boot-starter.
 angularfaces-spring-boot-starter | Component starter for [AngularFaces 2.1.12](http://angularfaces.net) JSF Component library. Pulls jsf-spring-boot-starter.
 adminfaces-spring-boot-starter | Template and Theme starter for [AdminFaces 1.0.0-RC19](http://adminfaces.github.io/site/). Pulls primefaces-spring-boot-starter.
