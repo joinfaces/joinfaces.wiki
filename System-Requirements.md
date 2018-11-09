@@ -3,7 +3,7 @@
 By default, JoinFaces 3.x requires:
 
 * [Java 8](http://java.com) or above
-* [Spring Boot 2.0.x](http://projects.spring.io/spring-boot/) 
+* [Spring Boot 2.0.x and 2.1.x](http://projects.spring.io/spring-boot/) 
 * [JSF 2.0, 2.1, 2.2 and 2.3](https://javaserverfaces.github.io/)
 
 JoinFaces 3.x supports:
