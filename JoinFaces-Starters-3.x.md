@@ -1,4 +1,4 @@
-There are seventeen JoinFaces Starters available: six basic starters, two utility starters, one meta starter, five component starters, one theme starter and one extra starter.
+There are seventeen JoinFaces Starters available: six basic starters, two utility starters, one meta starter, six component starters, one theme starter and one extra starter.
 
 While most of the starters can be combined, some starters are mutually exclusive:
 - `tomcat-spring-boot-starter`, `jetty-spring-boot-starter` and `undertow-spring-boot-starter`
