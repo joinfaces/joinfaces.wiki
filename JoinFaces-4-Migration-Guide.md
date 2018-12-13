@@ -8,7 +8,7 @@ The complete list of properties can be found [here](https://docs.joinfaces.org/c
 
 ## Starter dependencies
 
-`jsf-spring-boot-starter` doesn't pull OmniFaces anymore. If you want to continue using joinfaces, you have to declare an explicit dependency on `omnfaces1-spring-boot-starter`.
+`jsf-spring-boot-starter` doesn't pull OmniFaces anymore. If you want to continue using OmniFaces, you have to declare an explicit dependency on `omnfaces1-spring-boot-starter`.
 
 # New features
 
