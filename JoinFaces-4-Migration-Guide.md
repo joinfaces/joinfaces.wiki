@@ -10,7 +10,7 @@ The complete list of properties can be found [here](https://docs.joinfaces.org/c
 
 `jsf-spring-boot-starter` doesn't pull OmniFaces anymore. If you want to continue using OmniFaces, you have to declare an explicit dependency on `omnfaces1-spring-boot-starter`.
 
-`jsf-spring-boot-starter` doesn't pull `org.joinfaces:spring-security-jsf-taglib` anymore. If you want to continue using it, you have to declare an explicit dependency on `security-spring-boot-starter`.
+`org.joinfaces:spring-security-jsf-taglib` library was renamed to `org.joinfaces:joinfaces-security-taglib`. `jsf-spring-boot-starter` doesn't pull `org.joinfaces:spring-security-jsf-taglib` anymore. If you want to continue using it, you have to declare an explicit dependency on `security-spring-boot-starter`.
 
 # New features
 
