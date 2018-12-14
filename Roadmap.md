@@ -1,1 +1,1 @@
-The JSF Spring Boot Starter roadmap is community driven and the issues and goals for future releases are best reflected in the [Milestones section](https://github.com/joinfaces/joinfaces/milestones).
+JoinFaces roadmap is community driven and the issues and goals for future releases are best reflected in the [Milestones section](https://github.com/joinfaces/joinfaces/milestones).
