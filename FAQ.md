@@ -67,6 +67,3 @@ See [JoinFaces Bean Test project by *@larmic*](https://github.com/larmic/joinfac
 ### 12. How to cache resource files?
 
 [Answer.](https://github.com/joinfaces/joinfaces/issues/322)
-
-### 13. Using war packaging?
-[Answer.](https://github.com/joinfaces/joinfaces/issues/77)
