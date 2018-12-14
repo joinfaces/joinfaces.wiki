@@ -35,9 +35,10 @@ Component Starters (pulls jsf-spring-boot-starter) | Description
 [butterfaces-spring-boot-starter](../tree/master/joinfaces-starters/butterfaces-spring-boot-starter)	| Joinfaces Starter for [ButterFaces](http://butterfaces.org).
 [richfaces-spring-boot-starter](../tree/master/joinfaces-starters/richfaces-spring-boot-starter)	| Joinfaces Starter for [RichFaces](https://github.com/richfaces/richfaces).
 [angularfaces-spring-boot-starter](../tree/master/joinfaces-starters/angularfaces-spring-boot-starter)	| Joinfaces Starter for [AngularFaces](http://angularfaces.net).
+[security-spring-boot-starter](../tree/master/joinfaces-starters/security-spring-boot-starter)	| Joinfaces Security Starter.
 [omnifaces1-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces1-spring-boot-starter)	| Joinfaces Starter for [OmniFaces 1.x](http://omnifaces.org/).
 [omnifaces3-spring-boot-starter](../tree/master/joinfaces-starters/omnifaces3-spring-boot-starter)	| Joinfaces Starter for [OmniFaces 3.x](http://omnifaces.org/). Pulls [Weld](http://weld.cdi-spec.org) starter.
 
-Extra Starters (pulls rewrite-spring-boot-starter) | Description
+Extra Starters | Description
 ------------ | -------------
 [rewrite-spring-boot-starter](../tree/master/joinfaces-starters/rewrite-spring-boot-starter)	| Joinfaces Starter for [Ocpsoft Rewrite](https://www.ocpsoft.org/rewrite/).
