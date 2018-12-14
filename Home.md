@@ -32,7 +32,6 @@ Version | User Guide | Javadoc
 * [Spring Security JSF Facelet Tag support](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
-* [Using WAR packaging](https://github.com/joinfaces/joinfaces/issues/77)
 
 Development
 
