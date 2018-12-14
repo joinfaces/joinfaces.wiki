@@ -1,5 +1,5 @@
 
-This software is multi-module [Maven](http://maven.apache.org) project and follows [Spring Boot Reference](http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-developing-auto-configuration.html) to create JSF Auto Configuration.
+This software is multi-module [Gradle](https://gradle.org) project and follows [Spring Boot Reference](http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-developing-auto-configuration.html) to create JSF Auto Configuration.
 
 See what's inside root module:
 
@@ -10,7 +10,7 @@ module | Description
 [joinfaces-test](../tree/master/joinfaces-test)	| Utility JSF Mock classes library.
 [joinfaces-autoconfigure](../tree/master/joinfaces-autoconfigure)	| JoinFaces Autoconfiguration for JavaxFaces, [Mojarra](https://javaserverfaces.java.net/), [MyFaces](http://myfaces.apache.org/), [OmniFaces](http://omnifaces.org/), [Weld](http://weld.cdi-spec.org/), [PrimeFaces](http://primefaces.org/), [BootsFaces](http://bootsfaces.net/), [ButterFaces](http://butterfaces.net/), [AngularFaces](http://angularfaces.net/), [Tomcat](http://tomcat.apache.org), [Jetty](http://www.eclipse.org/jetty) and [Undertow](http://undertow.io). Integration solution for [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [Spring Boot](http://projects.spring.io/spring-boot/) and [CDI](http://www.cdi-spec.org/) annotations.
 [joinfaces-starters](../tree/master/joinfaces-starters)	| Group of all JoinFaces Starter modules listed below.
-[spring-security-jsf-taglib](../tree/master/spring-security-jsf-taglib)	| [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
+[joinfaces-security-taglib](../tree/master/joinfaces-security-taglib)	| [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
 [test-projects](../tree/master/test-projects)	| Test projects to build test joinfaces applications.
 
 See what's inside joinfaces starters modules:
