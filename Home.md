@@ -17,6 +17,12 @@ General
 
 Documentation
 
+Version | User Guide | Javadoc
+----------|------|----
+`current`  | [Reference Guide](https://docs.joinfaces.org/current/reference) | [Api](https://docs.joinfaces.org/current/api)
+`SNAPSHOT`  | [Reference Guide](https://docs.joinfaces.org/master-SNAPSHOT/reference) | [Api](https://docs.joinfaces.org/master-SNAPSHOT/api)
+
+
 * [Examples of JoinFaces usage](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JoinFaces-usage)
 * [JoinFaces Starters 3.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-3.x)
 * [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
