@@ -34,8 +34,6 @@ Version | User Guide | Javadoc
 * [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
 * [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [JSF namespace properties configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
-* [JSF and CDI annotations support](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
-* [Spring Security JSF Facelet Tag support](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
 
 # Development
 
