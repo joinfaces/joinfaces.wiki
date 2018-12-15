@@ -12,17 +12,22 @@ It autoconfigures [PrimeFaces](http://primefaces.org/), [PrimeFaces Extensions](
 
 It also aims to solve [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [Spring Boot](http://projects.spring.io/spring-boot/) integration features. Current version includes [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [CDI](http://www.cdi-spec.org/) annotations support and [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
 
-General
+# General
 
 * [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
 
-Documentation
+# Documentation
 
 Version | User Guide | Javadoc
 ----------|------|----
 `current`  | [Reference Guide](https://docs.joinfaces.org/current/reference) | [Api](https://docs.joinfaces.org/current/api)
 `SNAPSHOT`  | [Reference Guide](https://docs.joinfaces.org/master-SNAPSHOT/reference) | [Api](https://docs.joinfaces.org/master-SNAPSHOT/api)
 
+* [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
+* [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
+* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
+
+# Old Documentation
 
 * [Examples of JoinFaces usage](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JoinFaces-usage)
 * [JoinFaces Starters 3.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-3.x)
@@ -31,11 +36,8 @@ Version | User Guide | Javadoc
 * [JSF namespace properties configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
 * [JSF and CDI annotations support](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
 * [Spring Security JSF Facelet Tag support](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
-* [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
-* [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
-* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
 
-Development
+# Development
 
 * [Getting Help](https://github.com/joinfaces/joinfaces/wiki/Getting-Help)
 * [Contributing](https://github.com/joinfaces/joinfaces/wiki/Contributing)
