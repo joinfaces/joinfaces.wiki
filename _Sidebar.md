@@ -14,8 +14,6 @@
 * [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
 * [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [JSF Configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
-* [JSF and CDI annotations](https://github.com/joinfaces/joinfaces/wiki/JSF-and-CDI-annotations-support)
-* [Spring Security JSF Facelet Tag](https://github.com/joinfaces/joinfaces/wiki/Spring-Security-JSF-Facelet-Tag-support)
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
