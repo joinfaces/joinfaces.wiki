@@ -16,6 +16,11 @@ It also aims to solve [JSF](http://www.oracle.com/technetwork/java/javaee/javase
 
 * [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
 
+# Migration Guides
+
+* [v3 → v4](JoinFaces-4-Migration-Guide)
+* [v2 → v3](JoinFaces-3-Migration-Guide)
+
 # Documentation
 
 Version | User Guide | Javadoc
