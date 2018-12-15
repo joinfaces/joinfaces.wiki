@@ -9,6 +9,11 @@
 
 # Documentation
 
+Version | User Guide | Javadoc
+----------|------|----
+`current`  | [Reference Guide](https://docs.joinfaces.org/current/reference) | [Api](https://docs.joinfaces.org/current/api)
+`SNAPSHOT`  | [Reference Guide](https://docs.joinfaces.org/master-SNAPSHOT/reference) | [Api](https://docs.joinfaces.org/master-SNAPSHOT/api)
+
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
