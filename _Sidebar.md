@@ -9,6 +9,8 @@
 
 # Documentation
 
+# Old Documentation
+
 * [Examples](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JoinFaces-usage)
 * [JoinFaces Starters 3.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-3.x)
 * [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
