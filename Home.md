@@ -23,10 +23,11 @@ It also aims to solve [JSF](http://www.oracle.com/technetwork/java/javaee/javase
 
 # Documentation
 
-* [Current Reference Guide](https://docs.joinfaces.org/current/reference)
-* [Current Javadoc](https://docs.joinfaces.org/current/api)
-* [SNAPSHOT Reference Guide](https://docs.joinfaces.org/master-SNAPSHOT/reference)
-* [SNAPSHOT Javadoc](https://docs.joinfaces.org/master-SNAPSHOT/api)
+Version | User Guide | Javadoc
+----------|------|----
+`current`  | [Reference Guide](https://docs.joinfaces.org/current/reference) | [Api](https://docs.joinfaces.org/current/api)
+`SNAPSHOT`  | [Reference Guide](https://docs.joinfaces.org/master-SNAPSHOT/reference) | [Api](https://docs.joinfaces.org/master-SNAPSHOT/api)
+
 * [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
 * [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
 * [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
