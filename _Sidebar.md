@@ -9,6 +9,10 @@
 
 # Documentation
 
+* [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
+* [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
+* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
+
 # Old Documentation
 
 * [Examples](https://github.com/joinfaces/joinfaces/wiki/Examples-of-JoinFaces-usage)
@@ -16,9 +20,6 @@
 * [JoinFaces Starters 2.x](https://github.com/joinfaces/joinfaces/wiki/JoinFaces-Starters-2.x)
 * [System Requirements](https://github.com/joinfaces/joinfaces/wiki/System-Requirements)
 * [JSF Configuration](https://github.com/joinfaces/joinfaces/wiki/JSF-namespace-properties-configuration)
-* [FAQ](https://github.com/joinfaces/joinfaces/wiki/FAQ)
-* [JSF Bean Test](https://github.com/joinfaces/joinfaces/wiki/JSF-Bean-Test)
-* [WAR Deployment](https://github.com/joinfaces/joinfaces/wiki/WAR-Deployment)
 
 # Development
 
