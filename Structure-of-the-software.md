@@ -26,7 +26,7 @@ Basic Starters | Description
 
 Meta Starters | Description
 ------------ | -------------
-[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Joinfaces Starter that pulls [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) and [OmniFaces 1](http://omnifaces.org) starters.
+[jsf-spring-boot-starter](../tree/master/jsf-spring-boot-starters/jsf-spring-boot-starter)	| Joinfaces Starter that pulls [Tomcat](http://tomcat.apache.org/) and [Mojarra](https://javaserverfaces.java.net/) starters.
 
 Component Starters (pulls jsf-spring-boot-starter) | Description
 ------------ | -------------
