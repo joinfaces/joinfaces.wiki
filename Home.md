@@ -12,10 +12,6 @@ It autoconfigures [PrimeFaces](http://primefaces.org/), [PrimeFaces Extensions](
 
 It also aims to solve [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [Spring Boot](http://projects.spring.io/spring-boot/) integration features. Current version includes [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html) and [CDI](http://www.cdi-spec.org/) annotations support and [Spring Security](http://projects.spring.io/spring-security/) JSF Facelet Tag support.
 
-# General
-
-* [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
-
 # Migration Guides
 
 * [v3 → v4](JoinFaces-4-Migration-Guide)
