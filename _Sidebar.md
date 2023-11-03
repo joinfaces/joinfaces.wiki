@@ -1,7 +1,3 @@
-# General
-
-* [Roadmap](https://github.com/joinfaces/joinfaces/wiki/Roadmap)
-
 # Migration Guides
 
 * [v5.2](JoinFaces-5.2-Release-Notes)
