@@ -4,6 +4,7 @@
 
 # Migration Guides
 
+* [v5.2](JoinFaces-5.2-Release-Notes)
 * [v3 → v4](JoinFaces-4-Migration-Guide)
 * [v2 → v3](JoinFaces-3-Migration-Guide)
 
